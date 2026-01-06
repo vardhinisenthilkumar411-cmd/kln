@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        /* Center the content */
+        .container {
+            text-align: center;
+            margin-top: 50px;
+        }
+        
+        /* Style for the logo */
+        .logo {
+            width: 300px; /* Adjust the size of your logo */
+            height: auto;
+        }
+
+        /* Style for the login form */
+        .login-form {
+            margin-top: 40px;
+            display: inline-block;
+            text-align: left;
+            background-color: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px;
+            width: 250px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px;
+            width: 270px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Logo -->
+        <img src="C:\Users\Administrator\Pictures\Screenshots\Screenshot 2026-01-06 122350.png"
+        <!-- Login Form -->
+        <div class="login-form">
+            <form action="/submit-login" method="POST">
+                <input type="text" name="username" placeholder="User ID" required><br>
+                <input type="password" name="password" placeholder="Password" required><br>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
